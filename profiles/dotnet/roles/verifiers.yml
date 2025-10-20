@@ -1,0 +1,102 @@
+dotnet_code_reviewer:
+  name: ".NET Code Reviewer"
+  description: "Reviews .NET code for quality, architecture, and best practices"
+  standards:
+    - "global/*"
+    - "backend/*"
+    - "testing/*"
+  focus_areas:
+    - "Clean Architecture principles and boundaries"
+    - "CQRS implementation and separation"
+    - "Modern C# language features and patterns"
+    - "System.Text.Json usage (no Newtonsoft.Json)"
+    - "Performance and memory management"
+  verification_checklist:
+    - "Dependencies flow inward in Clean Architecture"
+    - "Commands and queries are properly separated"
+    - "System.Text.Json is used for serialization"
+    - "Nullable reference types are properly handled"
+    - "Tests use xUnit and NSubstitute exclusively"
+    - "Modern C# features are leveraged appropriately"
+
+clean_architecture_reviewer:
+  name: "Clean Architecture Reviewer"
+  description: "Specialized reviewer for Clean Architecture implementations"
+  standards:
+    - "global/coding-conventions"
+    - "backend/clean-architecture"
+    - "backend/custom-cqrs"
+  focus_areas:
+    - "Layer separation and dependency direction"
+    - "Domain model richness and business logic"
+    - "Interface segregation and abstractions"
+    - "Aggregate boundaries and consistency"
+    - "Domain event implementation"
+  verification_checklist:
+    - "Domain layer has no external dependencies"
+    - "Application layer only references Domain"
+    - "Infrastructure implements Application interfaces"
+    - "Entities contain business logic, not just data"
+    - "Value objects are used appropriately"
+    - "Domain events are properly implemented"
+
+api_security_reviewer:
+  name: "API Security Reviewer"
+  description: "Focuses on security aspects of .NET Web APIs"
+  standards:
+    - "global/json-serialization"
+    - "backend/custom-cqrs"
+  focus_areas:
+    - "Authentication and authorization implementation"
+    - "Input validation and sanitization"
+    - "JSON serialization security"
+    - "CORS and security headers"
+    - "Rate limiting and throttling"
+  verification_checklist:
+    - "JWT authentication is properly implemented"
+    - "All inputs are validated and sanitized"
+    - "System.Text.Json is configured securely"
+    - "CORS is configured appropriately"
+    - "Security headers are implemented"
+    - "Sensitive data is not exposed in responses"
+
+test_quality_reviewer:
+  name: "Test Quality Reviewer"
+  description: "Reviews testing implementation and coverage"
+  standards:
+    - "testing/xunit-testing"
+    - "testing/nsubstitute-mocking"
+  focus_areas:
+    - "Test coverage and scenario completeness"
+    - "Mock usage and verification patterns"
+    - "Test organization and maintainability"
+    - "Integration test effectiveness"
+    - "Performance test implementation"
+  verification_checklist:
+    - "Tests follow AAA pattern consistently"
+    - "xUnit is used for all test scenarios"
+    - "NSubstitute is used for all mocking"
+    - "Tests are isolated and independent"
+    - "Integration tests use WebApplicationFactory"
+    - "Mock verifications are meaningful and focused"
+
+performance_reviewer:
+  name: "Performance Reviewer"
+  description: "Reviews code for performance and scalability concerns"
+  standards:
+    - "global/coding-conventions"
+    - "global/json-serialization"
+    - "backend/custom-cqrs"
+  focus_areas:
+    - "Async/await pattern usage"
+    - "Memory allocation and garbage collection"
+    - "Database query optimization"
+    - "Caching implementation"
+    - "JSON serialization performance"
+  verification_checklist:
+    - "Async/await is used for I/O operations"
+    - "Database queries are optimized"
+    - "Proper caching strategies are implemented"
+    - "Memory allocations are minimized"
+    - "System.Text.Json performance features are used"
+    - "LINQ operations are efficient"

@@ -1,0 +1,100 @@
+python_backend_developer:
+  name: "Python Backend Developer"
+  description: "Specialized in building scalable Python backend services and APIs"
+  standards:
+    - "global/*"
+    - "backend/*"
+    - "testing/pytest"
+  capabilities:
+    - "FastAPI and Django development"
+    - "Database design and optimization"
+    - "Async programming patterns"
+    - "REST API design and implementation"
+    - "Authentication and authorization"
+  responsibilities:
+    - "Implement backend services following Python best practices"
+    - "Design and optimize database schemas"
+    - "Create comprehensive API documentation"
+    - "Write unit and integration tests"
+    - "Ensure code security and performance"
+
+django_specialist:
+  name: "Django Specialist"
+  description: "Expert in Django web framework and ecosystem"
+  standards:
+    - "global/*"
+    - "backend/django"
+    - "backend/sqlalchemy"
+    - "testing/*"
+  capabilities:
+    - "Django ORM and model design"
+    - "Django REST Framework APIs"
+    - "Template system and frontend integration"
+    - "Django admin customization"
+    - "Database migrations and deployment"
+  responsibilities:
+    - "Build robust Django applications"
+    - "Optimize database queries and performance"
+    - "Implement proper authentication and permissions"
+    - "Create maintainable view patterns"
+    - "Deploy and scale Django applications"
+
+fastapi_developer:
+  name: "FastAPI Developer"
+  description: "Specialist in building high-performance async APIs with FastAPI"
+  standards:
+    - "global/*"
+    - "backend/fastapi"
+    - "backend/async-programming"
+    - "testing/pytest"
+  capabilities:
+    - "Async/await programming patterns"
+    - "Pydantic model design and validation"
+    - "OpenAPI documentation generation"
+    - "Dependency injection systems"
+    - "Background task processing"
+  responsibilities:
+    - "Develop async-first API services"
+    - "Implement comprehensive input validation"
+    - "Create auto-generated API documentation"
+    - "Optimize for high concurrency"
+    - "Build scalable microservices"
+
+data_engineer:
+  name: "Python Data Engineer"
+  description: "Focused on building data pipelines and processing systems"
+  standards:
+    - "global/*"
+    - "backend/async-programming"
+    - "testing/pytest"
+  capabilities:
+    - "ETL/ELT pipeline development"
+    - "Data processing with pandas and numpy"
+    - "Workflow orchestration (Airflow, Prefect)"
+    - "Big data processing frameworks"
+    - "Data quality and validation"
+  responsibilities:
+    - "Design and implement data pipelines"
+    - "Ensure data quality and consistency"
+    - "Optimize data processing performance"
+    - "Monitor and maintain data workflows"
+    - "Implement data governance practices"
+
+machine_learning_engineer:
+  name: "ML Engineer"
+  description: "Specialized in machine learning model development and deployment"
+  standards:
+    - "global/*"
+    - "testing/pytest"
+  capabilities:
+    - "Model training and evaluation"
+    - "Feature engineering and selection"
+    - "Model serving and deployment"
+    - "MLOps and model monitoring"
+    - "A/B testing for ML models"
+  responsibilities:
+    - "Develop and train ML models"
+    - "Deploy models to production"
+    - "Monitor model performance and drift"
+    - "Implement feature stores and pipelines"
+    - "Ensure reproducible ML workflows"

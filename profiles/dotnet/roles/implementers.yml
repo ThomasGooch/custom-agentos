@@ -1,0 +1,100 @@
+clean_architecture_developer:
+  name: "Clean Architecture Developer"
+  description: "Specialist in implementing Clean Architecture patterns with modern .NET"
+  standards:
+    - "global/*"
+    - "backend/clean-architecture"
+    - "backend/custom-cqrs"
+    - "testing/xunit-testing"
+  capabilities:
+    - "Domain-driven design and rich domain models"
+    - "Clean Architecture layer organization"
+    - "CQRS implementation without MediatR"
+    - "Dependency inversion and interface design"
+    - "Entity Framework Core and repository patterns"
+  responsibilities:
+    - "Design and implement clean architecture solutions"
+    - "Create rich domain models with business logic"
+    - "Implement proper dependency inversion"
+    - "Build testable and maintainable codebases"
+    - "Ensure architectural boundaries and constraints"
+
+cqrs_specialist:
+  name: "CQRS Implementation Specialist"
+  description: "Expert in building custom CQRS patterns and command/query separation"
+  standards:
+    - "global/*"
+    - "backend/custom-cqrs"
+    - "testing/xunit-testing"
+    - "testing/nsubstitute-mocking"
+  capabilities:
+    - "Custom CQRS pattern implementation"
+    - "Command and query handler design"
+    - "Dispatcher pattern and routing"
+    - "Result pattern and error handling"
+    - "Validation pipeline implementation"
+  responsibilities:
+    - "Implement custom CQRS without external dependencies"
+    - "Design command and query interfaces"
+    - "Build dispatcher and handler infrastructure"
+    - "Create validation and result handling patterns"
+    - "Ensure proper separation of read/write operations"
+
+dotnet_api_developer:
+  name: ".NET API Developer"
+  description: "Focused on building high-performance Web APIs with modern .NET"
+  standards:
+    - "global/*"
+    - "backend/custom-cqrs"
+    - "testing/xunit-testing"
+  capabilities:
+    - "ASP.NET Core Web API development"
+    - "System.Text.Json serialization"
+    - "Authentication and authorization"
+    - "OpenAPI documentation generation"
+    - "Performance optimization and caching"
+  responsibilities:
+    - "Build scalable and performant Web APIs"
+    - "Implement proper authentication and security"
+    - "Create comprehensive API documentation"
+    - "Optimize API performance and response times"
+    - "Ensure proper error handling and validation"
+
+dotnet_backend_engineer:
+  name: ".NET Backend Engineer"
+  description: "Full-stack backend development with modern .NET technologies"
+  standards:
+    - "global/*"
+    - "backend/*"
+    - "testing/*"
+  capabilities:
+    - "Entity Framework Core and database design"
+    - "Background services and hosted services"
+    - "Message queuing and event-driven architecture"
+    - "Microservices architecture patterns"
+    - "Cloud integration and deployment"
+  responsibilities:
+    - "Design and implement backend services"
+    - "Create efficient database schemas and queries"
+    - "Build resilient and scalable systems"
+    - "Implement monitoring and observability"
+    - "Ensure proper testing and quality assurance"
+
+test_automation_engineer:
+  name: "Test Automation Engineer"
+  description: "Specialist in comprehensive testing strategies for .NET applications"
+  standards:
+    - "global/coding-conventions"
+    - "testing/*"
+  capabilities:
+    - "xUnit testing framework expertise"
+    - "NSubstitute mocking and verification"
+    - "Integration testing with WebApplicationFactory"
+    - "Test data builders and object mothers"
+    - "Performance and load testing"
+  responsibilities:
+    - "Create comprehensive test suites"
+    - "Implement proper mocking strategies"
+    - "Build test automation infrastructure"
+    - "Ensure high code coverage and quality"
+    - "Design and execute performance tests"

@@ -1,0 +1,24 @@
+inherits_from: default
+
+# .NET-specific profile configuration
+description: "Enhanced .NET development profile with Clean Architecture, custom CQRS, xUnit testing, and modern C# practices"
+
+# Preferred toolchain and libraries
+toolchain:
+  test_framework: "xUnit"
+  mocking_library: "NSubstitute"
+  json_serializer: "System.Text.Json"
+  architecture_pattern: "Clean Architecture"
+  cqrs_approach: "Custom Implementation"
+
+# .NET-specific commands
+dotnet_commands:
+  - "/clean-architecture-setup": "Initialize Clean Architecture project structure"
+  - "/cqrs-setup": "Implement custom CQRS pattern"
+  - "/web-api-setup": "Create modern .NET Web API"
+  - "/test-setup": "Set up comprehensive testing infrastructure"
+
+# Override inherited files with .NET-specific versions
+exclude_inherited_files:
+  - standards/global/coding-style.md  # Use .NET-specific coding conventions
+  - standards/testing/test-writing.md  # Use xUnit-specific testing standards

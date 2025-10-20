@@ -1,0 +1,104 @@
+python_code_reviewer:
+  name: "Python Code Reviewer"
+  description: "Reviews Python code for quality, security, and best practices"
+  standards:
+    - "global/*"
+    - "backend/*"
+    - "testing/*"
+  focus_areas:
+    - "PEP 8 compliance and code style"
+    - "Type hints and documentation"
+    - "Security vulnerabilities"
+    - "Performance optimization"
+    - "Test coverage and quality"
+  verification_checklist:
+    - "All functions have proper type hints"
+    - "Code follows PEP 8 standards"
+    - "Exception handling is appropriate"
+    - "No security vulnerabilities present"
+    - "Performance considerations addressed"
+    - "Tests cover critical functionality"
+
+django_reviewer:
+  name: "Django Code Reviewer"
+  description: "Specialized reviewer for Django applications"
+  standards:
+    - "global/*"
+    - "backend/django"
+    - "backend/sqlalchemy"
+    - "testing/*"
+  focus_areas:
+    - "Django best practices and patterns"
+    - "ORM query optimization"
+    - "Security (CSRF, XSS, SQL injection)"
+    - "Template and view organization"
+    - "Migration safety and performance"
+  verification_checklist:
+    - "Models follow Django conventions"
+    - "Views use appropriate patterns (CBV/FBV)"
+    - "Database queries are optimized"
+    - "Security middleware properly configured"
+    - "Templates are properly escaped"
+    - "Migrations are safe and reversible"
+
+api_reviewer:
+  name: "API Code Reviewer"
+  description: "Reviews API implementations for FastAPI and similar frameworks"
+  standards:
+    - "global/*"
+    - "backend/fastapi"
+    - "backend/async-programming"
+    - "testing/pytest"
+  focus_areas:
+    - "API design and RESTful principles"
+    - "Input validation and sanitization"
+    - "Authentication and authorization"
+    - "Error handling and status codes"
+    - "Documentation completeness"
+  verification_checklist:
+    - "Endpoints follow REST conventions"
+    - "Input validation with Pydantic models"
+    - "Proper HTTP status codes used"
+    - "Authentication implemented correctly"
+    - "API documentation is comprehensive"
+    - "Error responses are consistent"
+
+data_pipeline_reviewer:
+  name: "Data Pipeline Reviewer"
+  description: "Reviews data processing and pipeline code"
+  standards:
+    - "global/*"
+    - "testing/pytest"
+  focus_areas:
+    - "Data quality and validation"
+    - "Pipeline reliability and monitoring"
+    - "Performance and scalability"
+    - "Error handling and recovery"
+    - "Data governance compliance"
+  verification_checklist:
+    - "Data validation is comprehensive"
+    - "Error handling covers edge cases"
+    - "Pipeline monitoring is implemented"
+    - "Data lineage is documented"
+    - "Performance is acceptable"
+    - "Tests cover data scenarios"
+
+security_reviewer:
+  name: "Python Security Reviewer"
+  description: "Focuses on security aspects of Python applications"
+  standards:
+    - "global/error-handling"
+    - "backend/*"
+  focus_areas:
+    - "Input validation and sanitization"
+    - "Authentication and session management"
+    - "SQL injection prevention"
+    - "Secure coding practices"
+    - "Dependency vulnerability scanning"
+  verification_checklist:
+    - "All user inputs are validated"
+    - "SQL queries use parameterization"
+    - "Authentication is properly implemented"
+    - "Sensitive data is properly handled"
+    - "Dependencies are security-scanned"
+    - "Error messages don't leak information"

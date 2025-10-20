@@ -1,0 +1,24 @@
+inherits_from: default
+
+# Python-specific profile configuration
+description: "Enhanced Python development profile with pytest testing, uv package management, and specialized agents"
+
+# Preferred toolchain
+toolchain:
+  package_manager: "uv"
+  test_framework: "pytest"
+  formatter: "black"
+  type_checker: "mypy"
+  linter: "ruff"
+
+# Add Python-specific commands
+python_commands:
+  - "/django-setup": "Initialize Django project with best practices"
+  - "/fastapi-setup": "Create FastAPI service with standard configuration"
+  - "/data-pipeline": "Set up data processing pipeline"
+  - "/ml-project": "Initialize machine learning project structure"
+
+# Override some inherited standards with Python-specific versions
+exclude_inherited_files:
+  - standards/global/coding-style.md  # Use Python PEP 8 version instead
+  - standards/global/error-handling.md  # Use Python-specific error handling
